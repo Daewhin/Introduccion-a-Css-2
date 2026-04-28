@@ -1,0 +1,17 @@
+body{
+    font-family: 'open sans', sans-serif;
+}
+h1, h2{
+    font-family: 'bebas neue', sans-serif;
+}
+#Titulo-principal{
+    background-color: #ff5733;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.Dato-Curioso {
+    background-color: #f9e79f;
+    padding: 10px;
+    border-radius: 5px;
+}
